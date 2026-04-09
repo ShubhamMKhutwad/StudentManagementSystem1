@@ -1,0 +1,17 @@
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.deps.json
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.runtimeconfig.json
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Infrastructure.pdb
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Core.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\bin\Debug\net8.0\StudentManagementSystem.Core.pdb
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.csproj.AssemblyReference.cache
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.AssemblyInfoInputs.cache
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.AssemblyInfo.cs
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.csproj.CoreCompileInputs.cache
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentM.DB26BE34.Up2Date
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\refint\StudentManagementSystem.Infrastructure.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.pdb
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\StudentManagementSystem.Infrastructure.genruntimeconfig.cache
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Infrastructure\obj\Debug\net8.0\ref\StudentManagementSystem.Infrastructure.dll

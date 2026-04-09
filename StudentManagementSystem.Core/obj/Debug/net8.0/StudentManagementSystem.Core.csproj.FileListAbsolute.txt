@@ -1,0 +1,11 @@
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\bin\Debug\net8.0\StudentManagementSystem.Core.deps.json
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\bin\Debug\net8.0\StudentManagementSystem.Core.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\bin\Debug\net8.0\StudentManagementSystem.Core.pdb
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.AssemblyInfoInputs.cache
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.AssemblyInfo.cs
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.csproj.CoreCompileInputs.cache
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\refint\StudentManagementSystem.Core.dll
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\StudentManagementSystem.Core.pdb
+E:\ADVANTO ASSIGNMENT\StudentManagementSystem\StudentManagementSystem.Core\obj\Debug\net8.0\ref\StudentManagementSystem.Core.dll

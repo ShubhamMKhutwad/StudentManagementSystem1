@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="StudentManagementSystem.API/StudentManagementSystem.API.csproj" />
+  <Project Path="StudentManagementSystem.Core/StudentManagementSystem.Core.csproj" />
+  <Project Path="StudentManagementSystem.Infrastructure/StudentManagementSystem.Infrastructure.csproj" />
+</Solution>
